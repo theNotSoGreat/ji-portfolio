@@ -4,8 +4,8 @@ async function load(){const[a,b]=await Promise.all([fetch('/data/site.json'),fet
 function reveal(){const o=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');o.unobserve(x.target);x.target.querySelectorAll('.bar i').forEach(i=>i.style.width=i.dataset.w+'%');x.target.querySelectorAll('[data-n]').forEach(count)}}),{threshold:.15});document.querySelectorAll('.rv').forEach(e=>o.observe(e))}
 function count(el){const n=+el.dataset.n,s=el.dataset.s||'';if(RM){el.textContent=n+s;return}let t=0;const f=()=>{t+=1/50;el.textContent=Math.round(n*Math.min(t,1))+s;t<1&&requestAnimationFrame(f)};f()}
 function tilt(){if(RM)return;document.querySelectorAll('.card').forEach(c=>{c.onmousemove=e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(700px) rotateY(${x*10}deg) rotateX(${-y*10}deg)`};c.onmouseleave=()=>c.style.transform=''})}
-function theme(S){document.documentElement.style.setProperty('--ac',S.accent);$('#brand')&&($('#brand').innerHTML=esc(S.brand).replace(/^(\S+)/,'<b>$1</b>'))}
-function chrome(){addEventListener('load',()=>setTimeout(()=>$('#veil')?.classList.add('go'),250));$('#burger')?.addEventListener('click',()=>$('#menu').classList.toggle('open'));$('#menu')?.addEventListener('click',()=>$('#menu').classList.remove('open'))}
+function theme(S){document.documentElement.style.setProperty('--ac',S.accent);$('#brand')&&($('#brand').innerHTML='<img class="breathe" src="/uploads/logo-icon.webp" alt="">'+esc(S.brand).replace(/^(\S+)/,'<b>$1</b>'))}
+function chrome(){addEventListener('load',()=>setTimeout(()=>$('#veil')?.classList.add('go'),RM?0:2200));$('#veil')?.addEventListener('click',e=>e.currentTarget.classList.add('go'));$('#burger')?.addEventListener('click',()=>$('#menu').classList.toggle('open'));$('#menu')?.addEventListener('click',()=>$('#menu').classList.remove('open'))}
 const cardH=p=>`<a class="card rv" href="/project/${p.slug}" data-c="${esc(p.category)}"><img src="${esc(p.cover)}" alt="${esc(p.title)}" loading="lazy"><div><small>${esc(p.category)}</small><h3>${esc(p.title)}</h3><p>${esc(p.summary)}</p></div></a>`;
 async function home(){const[S,P]=await load();theme(S);
  $('#ht').textContent=S.heroTitle;$('#hs').textContent=S.heroSub;
@@ -20,7 +20,7 @@ async function home(){const[S,P]=await load();theme(S);
  $('#about').innerHTML=`<h2>${esc(S.aboutTitle)}</h2><p>${esc(S.about)}</p>`;
  $('#photo').outerHTML=S.photo?`<img class="ph" src="${esc(S.photo)}" alt="Ji">`:'<div class="ph">JI</div>';
  $('#links').innerHTML=`<a class="btn" href="mailto:${esc(S.email)}">Email</a><a class="btn ghost" href="${esc(S.whatsapp)}">WhatsApp</a><a class="btn ghost" href="${esc(S.upwork)}">Upwork</a><a class="btn ghost" href="${esc(S.freelancer)}">Freelancer</a>`;
- if(!RM)addEventListener('scroll',()=>{$('#gear').style.transform=`rotate(${scrollY*.25}deg)`},{passive:true});reveal()}
+ reveal()}
 async function proj(){const[S,P]=await load();theme(S);const q=new URLSearchParams(location.search).get('p'),slug=q||location.pathname.split('/').filter(Boolean).pop(),p=P.find(x=>x.slug==slug);
  if(!p){$('#pj').innerHTML='<h1>Not found</h1><a class="btn" href="/">Back</a>';return}
  document.title=p.title+' | '+S.brand;
