@@ -23,7 +23,7 @@ collections:
       - {label: Problem, name: problem, widget: text}
       - {label: Approach, name: approach, widget: text}
       - {label: Result, name: result, widget: text}
-      - {label: Tools and skills, name: tools, widget: list}
+      - {label: Tools and skills, name: tools, widget: list, field: {label: Tool, name: tool, widget: string}}
       - {label: 3D model (.glb), name: model3d, widget: file, required: false}
       - {label: Date, name: date, widget: string}
       - {label: Order (1 = first), name: order, widget: number, value_type: int, default: 50}
