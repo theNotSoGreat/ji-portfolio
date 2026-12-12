@@ -1,0 +1,23 @@
+{
+ "title": "Double Wishbone Suspension",
+ "category": "Chassis",
+ "cover": "/uploads/wishbone-render.webp",
+ "gallery": [
+  "/uploads/wishbone-frame.webp"
+ ],
+ "summary": "Suspension geometry that mounts to the frame and actually moves.",
+ "problem": "Wishbone geometry only works if the mounts, arms, spring, and upright all agree in 3D.",
+ "approach": "Modeled upper and lower arms, pushrod-style spring/damper, upright, and brake assembly, then placed the pickup points on the tube frame so the packaging works with the wheel and tire.",
+ "result": "A full corner assembly with mount brackets, ready to be checked for travel and clearance.",
+ "tools": [
+  "SolidWorks assemblies",
+  "Suspension geometry",
+  "Bracket & mount design",
+  "Brake & hub integration"
+ ],
+ "model3d": "",
+ "date": "2025-01-01",
+ "order": 4,
+ "featured": false,
+ "hidden": false
+}

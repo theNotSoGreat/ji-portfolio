@@ -1,0 +1,25 @@
+{
+ "title": "Suspension Spring Fatigue & RUL Monitor",
+ "category": "Prototyping",
+ "cover": "/uploads/fatigue-render.webp",
+ "gallery": [
+  "/uploads/fatigue-cad.webp"
+ ],
+ "summary": "A test rig that tells you how much life a spring has left.",
+ "problem": "Springs fail from fatigue, usually without warning. Predicting remaining useful life saves parts and downtime.",
+ "approach": "Designed a test rig in SolidWorks with a motor-driven wheel loading the spring, then paired it with an Arduino data logger and MATLAB analysis to track fatigue and estimate remaining useful life.",
+ "result": "A working concept that links mechanical design, sensing, and data analysis in one system.",
+ "tools": [
+  "SolidWorks",
+  "Arduino",
+  "MATLAB",
+  "Fatigue analysis",
+  "Test-rig design",
+  "Rendering"
+ ],
+ "model3d": "",
+ "date": "2025-01-01",
+ "order": 5,
+ "featured": true,
+ "hidden": false
+}

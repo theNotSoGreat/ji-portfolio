@@ -1,0 +1,53 @@
+backend:
+  name: github
+  repo: https://github.com/theNotSoGreat/ji-portfolio.git  # change this
+  branch: main
+local_backend: true
+media_folder: uploads
+public_folder: /uploads
+collections:
+  - name: projects
+    label: Projects
+    folder: content/projects
+    extension: json
+    format: json
+    create: true
+    slug: "{{slug}}"
+    summary: "{{title}} ({{category}})"
+    fields:
+      - {label: Title, name: title, widget: string}
+      - {label: Category, name: category, widget: select, options: [CAD, FEA, Reverse Engineering, Chassis, Sheet Metal, Prototyping]}
+      - {label: Cover image, name: cover, widget: image}
+      - {label: Gallery, name: gallery, widget: list, required: false, field: {label: Image, name: image, widget: image}}
+      - {label: One-line summary, name: summary, widget: string}
+      - {label: Problem, name: problem, widget: text}
+      - {label: Approach, name: approach, widget: text}
+      - {label: Result, name: result, widget: text}
+      - {label: Tools and skills, name: tools, widget: list}
+      - {label: 3D model (.glb), name: model3d, widget: file, required: false}
+      - {label: Date, name: date, widget: string}
+      - {label: Order (1 = first), name: order, widget: number, value_type: int, default: 50}
+      - {label: Featured, name: featured, widget: boolean, default: false}
+      - {label: Hide this project, name: hidden, widget: boolean, default: false}
+  - name: settings
+    label: Site settings
+    files:
+      - label: Site content
+        name: site
+        file: content/settings/site.json
+        format: json
+        fields:
+          - {label: Accent colour, name: accent, widget: color}
+          - {label: Brand, name: brand, widget: string}
+          - {label: Hero headline, name: heroTitle, widget: string}
+          - {label: Hero sub-line, name: heroSub, widget: string}
+          - {label: Services, name: services, widget: list, fields: [{label: Title, name: title, widget: string}, {label: Text, name: text, widget: string}]}
+          - {label: Skills, name: skills, widget: list, fields: [{label: Name, name: name, widget: string}, {label: Level 0-100, name: level, widget: number, value_type: int}]}
+          - {label: Stats, name: stats, widget: list, fields: [{label: Number, name: n, widget: number, value_type: int}, {label: Suffix, name: s, widget: string, required: false}, {label: Label, name: l, widget: string}]}
+          - {label: About title, name: aboutTitle, widget: string}
+          - {label: About text, name: about, widget: text}
+          - {label: Photo, name: photo, widget: image, required: false}
+          - {label: Email, name: email, widget: string}
+          - {label: WhatsApp link, name: whatsapp, widget: string}
+          - {label: Upwork link, name: upwork, widget: string}
+          - {label: Freelancer link, name: freelancer, widget: string}

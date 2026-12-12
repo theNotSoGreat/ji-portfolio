@@ -1,0 +1,24 @@
+{
+ "title": "Ford Truck Sheet-Metal Tray System",
+ "category": "Sheet Metal",
+ "cover": "/uploads/truck-render.webp",
+ "gallery": [
+  "/uploads/truck-cad.webp"
+ ],
+ "summary": "A flatbed that carries tools, locks, and opens where the crew needs it.",
+ "problem": "Work trucks lose hours to cluttered beds and badly placed storage. The tray had to fit a Ford F-series chassis, hold side boxes with latches, and still be buildable from flat sheet.",
+ "approach": "Modeled the full tray assembly in SolidWorks around the truck's real mounting points. Broke the body into sheet-metal parts with bends and reliefs, added hinged door panels and latch hardware, and ventilated the headboard with a laser-cut pattern.",
+ "result": "A complete assembly with fitted doors, latches, and a cut-ready part list. Every panel is flat-pattern ready for laser cutting and bending.",
+ "tools": [
+  "SolidWorks Sheet Metal",
+  "Assembly mates",
+  "Flat patterns",
+  "Hinge & latch design",
+  "Design for manufacturing"
+ ],
+ "model3d": "",
+ "date": "2025-01-01",
+ "order": 1,
+ "featured": true,
+ "hidden": false
+}

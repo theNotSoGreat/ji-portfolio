@@ -1,0 +1,20 @@
+{
+ "title": "Pedal Box & Brake Master Cylinder",
+ "category": "CAD",
+ "cover": "/uploads/pedal-box.webp",
+ "gallery": [],
+ "summary": "A compact pedal assembly that fits the floor and the brake line.",
+ "problem": "Pedal geometry has to align the master cylinder, pushrod, and driver travel without interference.",
+ "approach": "Modeled the pedal arm, bracket, mounting plate, master cylinder, reservoir, and hose in one assembly.",
+ "result": "A clean, mountable pedal box ready for prototyping.",
+ "tools": [
+  "SolidWorks assemblies",
+  "Sheet-metal brackets",
+  "Mechanism layout"
+ ],
+ "model3d": "",
+ "date": "2025-01-01",
+ "order": 7,
+ "featured": false,
+ "hidden": false
+}

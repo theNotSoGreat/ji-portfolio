@@ -1,0 +1,21 @@
+{
+ "title": "Automotive Intake System",
+ "category": "Reverse Engineering",
+ "cover": "/uploads/intake-mold.webp",
+ "gallery": [],
+ "summary": "Reverse-engineered intake piping and a silicone coupler, with the tooling to make it.",
+ "problem": "Aftermarket intake parts must fit tight engine bays and still seal. Guessing the geometry costs prototypes.",
+ "approach": "Measured and rebuilt the charge/intake pipe and its curved coupler in SolidWorks, checked fitment and packaging against the surrounding parts, then modeled a two-part mold to produce the coupler.",
+ "result": "Production-ready CAD for the pipe and coupler, plus mold geometry that separates cleanly.",
+ "tools": [
+  "SolidWorks surfacing",
+  "Reverse engineering",
+  "Packaging & fitment",
+  "Mold / cavity design"
+ ],
+ "model3d": "",
+ "date": "2025-01-01",
+ "order": 2,
+ "featured": true,
+ "hidden": false
+}

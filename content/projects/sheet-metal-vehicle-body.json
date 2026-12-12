@@ -1,0 +1,21 @@
+{
+ "title": "Sheet-Metal Vehicle Body & Rear Wing",
+ "category": "Sheet Metal",
+ "cover": "/uploads/sheetmetal-body.webp",
+ "gallery": [],
+ "summary": "A lightweight sheet-metal vehicle tub with a mounted rear wing.",
+ "problem": "Folded sheet gives a light, cheap structure, but only if every flange, bracket, and cut is designed to be made.",
+ "approach": "Designed the tub panels, the engine and rear-wing mounting brackets, and the pedal and steering features in SolidWorks sheet metal.",
+ "result": "A complete fabricable assembly built from laser-cut, folded panels.",
+ "tools": [
+  "SolidWorks Sheet Metal",
+  "Bracket design",
+  "Flat patterns",
+  "Assembly design"
+ ],
+ "model3d": "",
+ "date": "2025-01-01",
+ "order": 6,
+ "featured": false,
+ "hidden": false
+}

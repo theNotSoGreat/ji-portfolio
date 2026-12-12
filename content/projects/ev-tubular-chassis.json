@@ -1,0 +1,25 @@
+{
+ "title": "Formula Student / EV Tubular Chassis",
+ "category": "Chassis",
+ "cover": "/uploads/chassis-buggy.webp",
+ "gallery": [
+  "/uploads/fea-1.webp",
+  "/uploads/fea-2.webp"
+ ],
+ "summary": "A tubular chassis designed, then stress-tested before anyone cut a tube.",
+ "problem": "A chassis has to be stiff, light, and safe, and you want to know that before fabrication, not after.",
+ "approach": "Built the tube frame in SolidWorks, set up beam-element FEA with real load cases (suspension points, driver, mounts), and read displacement plots to find the soft spots and add triangulation.",
+ "result": "Two load cases solved. Peak resultant displacement reads about 3.2 mm in one case and about 6.9 mm in the other, which pinpoints exactly where bracing is worth adding.",
+ "tools": [
+  "SolidWorks Weldments",
+  "SolidWorks Simulation (beam FEA)",
+  "Load-case setup",
+  "Tube triangulation",
+  "Result interpretation"
+ ],
+ "model3d": "",
+ "date": "2025-01-01",
+ "order": 3,
+ "featured": true,
+ "hidden": false
+}

@@ -1,0 +1,74 @@
+{
+ "accent": "#FF6A1A",
+ "brand": "Ji designs stuff",
+ "heroTitle": "Got a part that needs to fit, hold up, and be built? I design it.",
+ "heroSub": "Mechanical design, FEA and reverse engineering for clients in the USA, UK, Germany and Canada.",
+ "services": [
+  {
+   "title": "CAD Modeling",
+   "text": "Parts and assemblies that fit first time, with clean drawings."
+  },
+  {
+   "title": "FEA",
+   "text": "Will it hold? Stress and displacement studies before you build."
+  },
+  {
+   "title": "Reverse Engineering",
+   "text": "Have the part but not the drawing? I rebuild it in CAD."
+  },
+  {
+   "title": "Sheet-Metal Design",
+   "text": "Flat-pattern-ready parts made for laser cutting and bending."
+  },
+  {
+   "title": "Prototyping",
+   "text": "Test rigs and prototypes, including Arduino and MATLAB."
+  }
+ ],
+ "skills": [
+  {
+   "name": "SolidWorks",
+   "level": 90
+  },
+  {
+   "name": "FEA / Simulation",
+   "level": 75
+  },
+  {
+   "name": "Sheet Metal & Weldments",
+   "level": 85
+  },
+  {
+   "name": "MATLAB",
+   "level": 65
+  },
+  {
+   "name": "Arduino",
+   "level": 65
+  }
+ ],
+ "stats": [
+  {
+   "n": 2,
+   "s": "+",
+   "l": "Years in CAD"
+  },
+  {
+   "n": 7,
+   "s": "",
+   "l": "Projects shown"
+  },
+  {
+   "n": 2,
+   "s": "",
+   "l": "Industry internships"
+  }
+ ],
+ "aboutTitle": "Hi, I'm Ji.",
+ "about": "I'm a mechanical automotive engineer (BSc, Ain Shams University, Egypt). Two internships, at a Jeep assembly plant and at Ghabbour Automotive, taught me how parts are really built. Since then I design parts that are made to be manufactured, and I check them before they're built.",
+ "photo": "",
+ "email": "hello@example.com",
+ "whatsapp": "https://wa.me/201000000000",
+ "upwork": "https://www.upwork.com/",
+ "freelancer": "https://www.freelancer.com/"
+}

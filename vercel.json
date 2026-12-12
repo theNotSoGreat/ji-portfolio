@@ -1,0 +1,1 @@
+{"buildCommand":"npm install && node build.js","outputDirectory":".","rewrites":[{"source":"/project/:s","destination":"/project.html"}]}
