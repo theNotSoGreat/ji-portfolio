@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: theNotSoGreat/ji-portfolio# change this
+  repo: theNotSoGreat/ji-portfolio
   branch: main
 local_backend: true
 media_folder: uploads
